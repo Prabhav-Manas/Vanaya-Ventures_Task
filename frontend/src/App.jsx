@@ -1,4 +1,5 @@
 import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
+
 import ProtectedRoute from './shared/components/ProtectedRoute'
 import PublicRoute from "./shared/components/PublicRoute";
 
