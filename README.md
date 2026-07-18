@@ -92,7 +92,7 @@ npm run dev
 
 ```env
 PORT=8000
-MONGODB_URI=<your-mongodb-uri>
+MONGODB_URL=<your-mongodb-uri>
 JWT_SECRET=<your-secret>
 FRONTEND_URL=http://localhost:5173
 ```
